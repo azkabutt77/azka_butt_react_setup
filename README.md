@@ -1,3 +1,13 @@
+# Azka Butt — Assignment 3
+
+Run `npm ci`, then `npm start`. With an Android device or emulator connected, run `npm run android` in another terminal.
+
+1. From Welcome, open Sign Up and create a demo account. Both forms have a back arrow.
+2. Log in with the same phone number or email and password. Use sample data. Accounts disappear when the app restarts. The Facebook button offers a guest demo.
+3. Switch between Home, Profile, Settings and About. The active icon and label turn pink. Choose Log Out in Settings to return to Welcome.
+
+Run `npm test -- --runInBand` to test signup and login.
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
